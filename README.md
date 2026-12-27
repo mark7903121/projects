@@ -2,6 +2,8 @@
 I build local-first AI tools and test them on real use.
 ## Weverse LIVE Real-Time Translator
 Chrome extension + local backend translating Korean/Japanese/English livestreams into Traditional Chinese in real time. Whisper large-v3-turbo + HY-MT 7B fully local on an RTX 3060 Ti. Language locking (ko>ja>en), speculative recognition, speaker diarization, fan-glossary system, hallucination guards. 26 versions shipped, tested on real K-pop livestreams.
+
+Code: https://github.com/mark7903121/weverse-live-translate
 ## Taiwan Stock Research System (2330 / 4749)
 Multi-model forecasting with P10/P50/P90 cones, frozen-rule backtesting, paper trading, volatility-based position sizing, stop-loss and drawdown controls.
 ## Multi-AI Orchestration
