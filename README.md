@@ -1,12 +1,16 @@
-# Mark Tsai — Local-first AI Builder
-I build local-first AI tools and test them on real use.
-## Weverse LIVE Real-Time Translator
-Chrome extension + local backend translating Korean/Japanese/English livestreams into Traditional Chinese in real time. Whisper large-v3-turbo + HY-MT 7B fully local on an RTX 3060 Ti. Language locking (ko>ja>en), speculative recognition, speaker diarization, fan-glossary system, hallucination guards. 26 versions shipped, tested on real K-pop livestreams.
+# Projects — Mark Tsai
 
-Code: https://github.com/mark7903121/livestream-translator
-## Taiwan Stock Research System (2330 / 4749)
-Multi-model forecasting with P10/P50/P90 cones, frozen-rule backtesting, paper trading, volatility-based position sizing, stop-loss and drawdown controls.
-## Multi-AI Orchestration
-Muse dispatching headless Claude Code, Gemini API and Cloudflare Workers AI in parallel for design reviews, code audits and batch processing, with quota-aware task routing.
-## What I want to build with Grok
-A real-time X sentiment layer via x_search for stock signals and K-pop livestream events, evaluated through backtesting and paper trading before trusting it. Structured feedback on latency, tool-call failures and search quality across two workloads: fast-moving fan events and financial research.
+Local-first AI builder. I build tools, test them on real use, and iterate with multi-AI orchestration (Muse dispatching Claude Code, Gemini, Cloudflare Workers AI).
+
+| Project | What | Stack | Status |
+|---|---|---|---|
+| [Livestream Translator](https://github.com/mark7903121/livestream-translator) | Real-time ko/ja/en livestream speech → Traditional Chinese subtitles, fully local | Whisper large-v3-turbo, HY-MT 7B, Chrome extension | v0.5.27, active |
+| Taiwan Stock Research | 2330/4749 multi-model forecasting, frozen-rule backtesting, paper trading | Python, Cnyes/TWSE data, LLM analysts | private, daily |
+| Multi-AI Orchestration | Quota-aware routing across Claude Code / Gemini / Cloudflare / local models | Python, headless agents | private, daily |
+| Japan Travel Checklist | Curated food/shopping list from social posts, interactive checklist | Web app | private |
+
+## Principles
+
+- **Local-first**: private data stays on my machines; cloud only for public/batch work.
+- **Free-first**: exhaust free tiers before paying; measure quota like money.
+- **Verified, not vibes**: tests, backtests, and live-session logs before claiming it works.
